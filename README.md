@@ -40,6 +40,6 @@ Aplicación web simple para gestionar una lista de tareas, desarrollada con Java
 
 Este proyecto fue desarrollado como parte de un ejercicio práctico de aprendizaje, basado en el siguiente tutorial:
 
-- Cómo crear una aplicación de lista de tareas con HTML, CSS y JavaScript – GreatStack (lihttps://www.youtube.com/watch?v=G0jO8kUrg-Ink)
+- Cómo crear una aplicación de lista de tareas con HTML, CSS y JavaScript – GreatStack (https://www.youtube.com/watch?v=G0jO8kUrg-I)
 
 El código fue adaptado y modificado para comprender la lógica y aplicar mejoras personales.
